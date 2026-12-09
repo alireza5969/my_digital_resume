@@ -2,7 +2,7 @@
 <html>
 
 <head>
-    <link rel="icon" type="image/png" href="/assets/profile_pic2.png">
+    <link rel="icon" type="image/png" href="./assets/profile_pic2.png">
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <title>Alireza Sadeghi</title>
@@ -34,18 +34,17 @@
                     var profilePics = ['profile_pic1.png', 'profile_pic2.png'];
                     var randomIndex = Math.floor(Math.random() * profilePics.length);
                     var profilePic = document.getElementById('profile-pic');
-                    profilePic.src = './assets/images/' + profilePics[randomIndex];
+                    if (profilePic) {
+                        profilePic.src = './assets/images/' + profilePics[randomIndex];
+                    }
                 });
             </script>
 
             <div>
                 <h1 id="user-name">Alireza Sadeghi, MD</h1>
-                <p id="bio"><b>General physician</b>, <b>researcher</b>, <b>computer
-                        programmer</b>, </b>and <b>clinical data scientist</b> at Shiraz University of
-                    Medical Sciences,
+                <p id="bio"><b>General physician</b>, <b>researcher</b>, <b>computer programmer</b>, and <b>clinical data scientist</b> at Shiraz University of Medical Sciences,
                     Shiraz,
-                    Iran.<br>Interested in <b>reproducible research</b>, <b>clinical
-                        data science</b>,
+                    Iran.<br>Interested in <b>reproducible research</b>, <b>clinical data science</b>,
                     <b>epidemiology</b>, <b>clinical research design</b>, <b>machine learning</b>, <b>bitcoin</b>, and <b><i
                             class="fa-brands fa-r-project"></i>
                         programming</b>.<br>
@@ -54,7 +53,7 @@
                         class="fa-brands fa-raspberry-pi"></i>, or tinkering with my homelab.
                     I also self-host an E2EE messaging service on top of the clearnet and Yggdrasil network for my
                     friends and family.<br>
-                    I use Arch, BTW!</a>
+                    I use Arch, BTW!
                 </p>
                 <p id="email">📧 <a href="mailto:alireza@sadeghimd.ir" target="_blank">alireza@sadeghimd.ir</a>, <a
                         href="mailto:alireza.sadeghi.md@gmail.com" target="_blank">alireza.sadeghi.md@gmail.com</a>
@@ -105,20 +104,10 @@
                 <li>✔ <b>Epidemiology</b><br> trials · cohorts · case-controls · case-cohort · nested&nbsp;case-controls
                     · diagnostic&nbsp;test&nbsp;accuracy · research&nbsp;leadership · large-scale registries</li><br>
                 <li>✔ <b>Languages</b><br> Persian [Native] · English [Full professional proficiency, TOEFL: 113/120, CELPIP-G: 11/12] ·
-                    Esperanto★</span></span> [exploring] · French [Learning, currently: A1]</li>
+                    Esperanto★ [exploring] · French [Learning, currently: A1]</li>
             </ul>
         </section>
 
-
-
-        <script>
-            document.addEventListener('DOMContentLoaded', function () {
-                var dropdownBtn = document.querySelector('.dropdown-btn');
-                dropdownBtn.addEventListener('click', function () {
-                    dropdownBtn.classList.toggle('active');
-                });
-            });
-        </script>
         <div class="line-break"></div>
         <section id="work-history-wrapper" class="section--page">
             <h2>Work History</h2>
@@ -135,20 +124,14 @@
         </section>
         <div class="line-break"></div>
 
-        <section id="work-history-wrapper" class="section--page">
-
+        <section id="education-wrapper" class="section--page">
             <h2>Education</h2>
-
-
             <div class="card--work-history">
                 <strong>✔ Doctor of medicine<p class="work-place">Shiraz University of Medical Sciences</p></strong>
                 <p>2015 - 2022</p>
-                <strong>✔ Master of public health (health policy)<p class="work-place">Shiraz University of Medical
-                        Sciences</p></strong>
+                <strong>✔ Master of public health (health policy)<p class="work-place">Shiraz University of Medical Sciences</p></strong>
                 <p>2023 - 2025</p>
-
             </div>
-
         </section>
         <div class="line-break"></div>
         <section class="section--page">
@@ -168,9 +151,7 @@
                 <div class="card--techstack"><span>AME Medical Journal</span></div>
                 <div class="card--techstack"><span>JBI Evidence Synthesis</span></div>
                 <div class="card--techstack"><span>Andrologia</span></div>
-                <div class="card--techstack"><span>American Society for Reproductive Medicine (ASRM) – 2026
-                        Congress</span></div>
-
+                <div class="card--techstack"><span>American Society for Reproductive Medicine (ASRM) – 2026 Congress</span></div>
                 <br><br>
             </div>
         </section>
@@ -178,7 +159,6 @@
         <div class="line-break"></div>
         <section class="section--page">
             <h2>Passions</h2>
-
             <div id="wrapper--techstack__items">
                 <div class="card--techstack"><span><i class="fa-brands fa-r-project"></i> programming</span></div>
                 <div class="card--techstack"><span>visualization and graphical design</span></div>
@@ -187,264 +167,111 @@
                 <div class="card--techstack"><span>reproducible research</span></div>
                 <div class="card--techstack"><span>health research methodology</span></div>
                 <div class="card--techstack"><span>computer and technology</span></div>
-                <div class="card--techstack"><span>GNU/Linux <i class="fa-brands fa-linux"
-                            style="color: Blacka;"></i></span></div>
+                <div class="card--techstack"><span>GNU/Linux <i class="fa-brands fa-linux" style="color: Blacka;"></i></span></div>
                 <div class="card--techstack"><span>family and friends</span></div>
-                <div class="card--techstack"><span><i class="fab fa-btc" style="color: #FF9900;"></i>itcoin</span></div>
-                <div class="card--techstack">
-                    <span>Esperanto<span class="esperanto-star">★</span></span>
-                </div>
+                <div class="card--techstack"><span><i class="fab fa-btc" style="color: #FF9900;"></i> bitcoin</span></div>
+                <div class="card--techstack"><span>Esperanto<span class="esperanto-star">★</span></span></div>
                 <br><br>
             </div>
         </section>
 
-
         <div class="line-break"></div>
         <section class="section--page">
             <h2>Publications</h2>
-
             <ol class="custom-list">
-
                 <div class="card--project">
-                    <li> <a href="https://doi.org/10.1016/j.jstrokecerebrovasdis.2023.107427"
-                            target="_blank">Endovascular therapy for acute stroke with a large infarct core: A
-                            systematic review and meta-analysis</a><br> <i>Journal of Stroke and Cerebrovascular
-                            Diseases · 2023</i> </li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.1002/ccr3.8211" target="_blank">Massive pulmonary embolism post
-                            sleeve gastrectomy treated with systemic thrombolytic: A case report</a><br> <i>Clinical
-                            Case Reports · 2023</i><br>
-                        <p class="role">Corresponding author</p>
-                    </li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.1002/cam4.6353" target="_blank">Correspondence on "Salivary
-                            biomarkers in breast cancer diagnosis: A systematic review and diagnostic
-                            meta-analysis"</a><br> <i>Cancer Medicine · 2023</i><br>
-                        <p class="role">Corresponding author</p>
-                    </li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.30476/beat.2025.107657.1618" target="_blank">
-The Role of Urine Alkalinization in Preventing Rhabdomyolysis-Induced Acute Kidney Injury and Need for Dialysis: A Systematic Review and Meta-Analysis
-</a><br> <i>Bulletin of Emergency and Trauma · 2025</i>
-                    </li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.1016/j.wneu.2023.05.029" target="_blank">Early Morning Cortisol
-                            Level as a Predictive Factor for Long-Term Glucocorticoid Replacement After Pituitary
-                            Surgery: A Systematic Review and Meta-Analysis</a><br> <i>World Neurosurgery · 2023</i>
-                    </li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.1002/hsr2.1505" target="_blank">Global prevalence of Helicobacter
-                            pylori infection among individuals with obesity: A protocol for a systematic review and
-                            meta-analysis</a><br> <i>Health Science Reports · 2023</i><br>
-                        <p class="role">First & corresponding author</p>
-                    </li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.1002/hsr2.1495" target="_blank">Prevalence of body dysmorphic
-                            disorder in rhinoplasty candidates: A systematic review and meta-analysis</a><br> <i>Health
-                            Science Reports · 2023</i><br>
-                        <p class="role">Corresponding author</p>
-                    </li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.1136/jnis-2023-snis.374" target="_blank">E-275 Endovascular therapy
-                            for acute stroke with a large ischemic region: a systematic review and meta-analysis</a><br>
-                        <i>Journal of NeuroInterventional Surgery · 2023</i>
-                    </li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.3389/fendo.2023.1202560" target="_blank">Protective effects of
-                            melatonin against oxidative stress induced by metabolic disorders in the male reproductive
-                            system: a systematic review and meta-analysis of rodent models</a><br> <i>Frontiers in
-                            Endocrinology · 2023</i><br>
-                        <p class="role">Co-first author</p>
-                    </li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.1002/hsr2.1167" target="_blank">Effects of l-arginine
-                            supplementation in patients with sickle cell disease: A systematic review and meta-analysis
-                            of clinical trials</a><br> <i>Health Science Reports · 2023</i><br>
-                        <p class="role">First author</p>
-                    </li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.3389/fendo.2023.1123999" target="_blank">Protective effects of
-                            melatonin against physical injuries to testicular tissue: A systematic review and
-                            meta-analysis of animal models</a><br> <i>Frontiers in Endocrinology · 2023</i><br>
-                        <p class="role">Co-first author</p>
-                    </li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.3389/fendo.2023.1119553" target="_blank">Protective effects of
-                            melatonin against the toxic effects of environmental pollutants and heavy metals on
-                            testicular tissue: A systematic review and meta-analysis of animal studies</a><br>
-                        <i>Frontiers in Endocrinology · 2023</i><br>
-                        <p class="role">Co-first author</p>
-                    </li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.1177/10815589221150645" target="_blank">Correspondence on
-                            "Prognostic significance of complement factors in severely ill patients with
-                            COVID-19"</a><br> <i>Journal of Investigative Medicine · 2023</i><br>
-                        <p class="role">First author</p>
-                    </li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.4330/wjc.v14.i12.617" target="_blank">Conduction system disorders
-                            and electrocardiographic findings in COVID-19 deceased patients in 2021, Shiraz,
-                            Iran</a><br><i>World Journal of Cardiology · 2023</i><br>
-                        <p class="role">Lead author (thesis)</p>
-                    </li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.5812/archcid-122525" target="_blank">The Efficacy of Ivermectin and
-                            Metronidazole vs. Standard Treatment Protocols on Outcomes of COVID-19 in Hospitalized
-                            Patients: A Triple-Blinded Randomized Controlled Trial</a><br> Archives of <i>Clinical
-                            Infectious Diseases · 2022</i></li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.1016/j.yebeh.2022.108888" target="_blank">Driving restrictions in
-                            patients with seizures; a review of the regulations from the English-speaking
-                            nations</a><br> <i>Epilepsy & Behavior · 2022</i> </li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.3389/fendo.2023.1184745" target="_blank">Protective effects of
-                            exogenous melatonin therapy against oxidative stress to male reproductive tissue caused by
-                            anti-cancer chemical and radiation therapy: a systematic review and meta-analysis of animal
-                            studies</a><br> <i>Frontiers in Endocrinology · 2023</i><br>
-                        <p class="role">Senior author</p>
-                    </li>
-                </div>
-
-                <div class="card--project">
-                    <li> <a href="https://doi.org/10.5812/semj-128688" target="_blank">ECG Prediction of Mortality in
-                            COVID-19 Patients by Sokolow-Lyon Voltage</a><br> <i>Shiraz E-Medical Journal · 2022</i><br>
-                        <p class="role">Lead author (thesis)</p>
-                    </li>
+                    <li><a href="https://doi.org/10.1016/j.jstrokecerebrovasdis.2023.107427" target="_blank">Endovascular therapy for acute stroke with a large infarct core: A systematic review and meta-analysis</a><br><i>Journal of Stroke and Cerebrovascular Diseases · 2023</i></li>
                 </div>
                 <div class="card--project">
-                    <li> <a href="https://doi.org/10.1002/hsr2.1901" target="_blank">Global incidence of intrahepatic
-                            cholestasis of pregnancy: A protocol for systematic review and meta‐analysis</a><br>
-                        <i>Health Science Reports · 2024</i><br>
-                        <p class="role">First & corresponding author</p>
-                    </li>
+                    <li><a href="https://doi.org/10.1002/ccr3.8211" target="_blank">Massive pulmonary embolism post sleeve gastrectomy treated with systemic thrombolytic: A case report</a><br><i>Clinical Case Reports · 2023</i><br><p class="role">Corresponding author</p></li>
                 </div>
                 <div class="card--project">
-                    <li> <a href="https://doi.org/10.1002/pbc.30916" target="_blank">Electrocardiographic abnormalities
-                            in patients with sickle cell disease: A systematic review and meta-analysis</a><br>
-                        <i>Pediatric Blood & Cancer · 2024</i><br>
-                        <p class="role">Corresponding author</p>
-                    </li>
+                    <li><a href="https://doi.org/10.1002/cam4.6353" target="_blank">Correspondence on "Salivary biomarkers in breast cancer diagnosis: A systematic review and diagnostic meta-analysis"</a><br><i>Cancer Medicine · 2023</i><br><p class="role">Corresponding author</p></li>
                 </div>
                 <div class="card--project">
-                    <li> <a href="https://doi.org/10.1002/edm2.472" target="_blank">Machine-learning algorithms in
-                            screening for type 2 diabetes mellitus: Data from Fasa Adults Cohort Study</a><br>
-                        <i>Endocrinology, Diabetes & Metabolism · 2024</i><br>
-                    </li>
+                    <li><a href="https://doi.org/10.30476/beat.2025.107657.1618" target="_blank">The Role of Urine Alkalinization in Preventing Rhabdomyolysis-Induced Acute Kidney Injury and Need for Dialysis: A Systematic Review and Meta-Analysis</a><br><i>Bulletin of Emergency and Trauma · 2025</i></li>
                 </div>
                 <div class="card--project">
-                    <li> <a href="https://link.springer.com/article/10.1007/s15010-024-02244-7"
-                            target="_blank">Estimates of global and regional prevalence of Helicobacter pylori infection
-                            among individuals with obesity: a systematic review and meta-analysis</a><br> <i>Infection ·
-                            2024</i><br>
-                        <p class="role">First & corresponding author</p>
-                    </li>
+                    <li><a href="https://doi.org/10.1016/j.wneu.2023.05.029" target="_blank">Early Morning Cortisol Level as a Predictive Factor for Long-Term Glucocorticoid Replacement After Pituitary Surgery: A Systematic Review and Meta-Analysis</a><br><i>World Neurosurgery · 2023</i></li>
                 </div>
                 <div class="card--project">
-                    <li> <a href="https://onlinelibrary.wiley.com/doi/10.1002/hsr2.2212"
-                            target="_blank">Electrocardiographic findings in patients with sickle cell disease: A
-                            protocol for systematic review and meta-analysis</a><br> <i>Health Science Reports ·
-                            2024</i><br>
-                        <p class="role">First author</p>
-                    </li>
+                    <li><a href="https://doi.org/10.1002/hsr2.1505" target="_blank">Global prevalence of Helicobacter pylori infection among individuals with obesity: A protocol for a systematic review and meta-analysis</a><br><i>Health Science Reports · 2023</i><br><p class="role">First & corresponding author</p></li>
                 </div>
                 <div class="card--project">
-                    <li> <a href="https://stemcellres.biomedcentral.com/articles/10.1186/s13287-024-03829-7"
-                            target="_blank">Comparative effectiveness of mesenchymal stem cell versus bone-marrow
-                            mononuclear cell transplantation in heart failure: a meta-analysis of randomized controlled
-                            trials</a><br> <i>Stem Cell Research & Therapy · 2024</i><br> </li>
+                    <li><a href="https://doi.org/10.1002/hsr2.1495" target="_blank">Prevalence of body dysmorphic disorder in rhinoplasty candidates: A systematic review and meta-analysis</a><br><i>Health Science Reports · 2023</i><br><p class="role">Corresponding author</p></li>
                 </div>
                 <div class="card--project">
-                    <li> <a href="https://journals.lww.com/annals-of-medicine-and-surgery/abstract/9900/radioprotective_effects_of_melatonin_therapy.2303.aspx"
-                            target="_blank">Radioprotective Effects of Melatonin Therapy
-                            Against Testicular Oxidative Stress: A Systematic Review and Meta-Analysis of Rodent
-                            Models</a><br> <i>Annals of Medicine and Surgery · 2024</i><br>
-                        <p class="role">Corresponding author</p>
-                    </li>
+                    <li><a href="https://doi.org/10.1136/jnis-2023-snis.374" target="_blank">E-275 Endovascular therapy for acute stroke with a large ischemic region: a systematic review and meta-analysis</a><br><i>Journal of NeuroInterventional Surgery · 2023</i></li>
                 </div>
                 <div class="card--project">
-                    <li> <a href="https://doi.org/10.1186/s12916-025-03935-0" target="_blank">Global and Regional
-                            Incidence of Intrahepatic
-                            Cholestasis of Pregnancy: A
-                            Systematic Review and Meta-Analysis</a><br> <i>BMC Medicine · 2025</i><br>
-                        <p class="role">Co-first & corresponding author</p>
-                    </li>
+                    <li><a href="https://doi.org/10.3389/fendo.2023.1202560" target="_blank">Protective effects of melatonin against oxidative stress induced by metabolic disorders in the male reproductive system: a systematic review and meta-analysis of rodent models</a><br><i>Frontiers in Endocrinology · 2023</i><br><p class="role">Co-first author</p></li>
                 </div>
                 <div class="card--project">
-                    <li> <a href="https://www.doi.org/" target="_blank">Performance Comparison of Machine Learning
-                            Algorithms for Screening and Predicting 5-year Incidence of Type 2 Diabetes Mellitus:
-                            Analyses on Kavar Adults Cohort Study from Iran</a><br> <i>Health Science Reports ·
-                            2026</i><br>
-                        <p class="under-review">Under Review</p>
-                        <p class="role">First author</p>
-                    </li>
+                    <li><a href="https://doi.org/10.1002/hsr2.1167" target="_blank">Effects of l-arginine supplementation in patients with sickle cell disease: A systematic review and meta-analysis of clinical trials</a><br><i>Health Science Reports · 2023</i><br><p class="role">First author</p></li>
                 </div>
                 <div class="card--project">
-                    <li> <a href="https://onlinelibrary.wiley.com/doi/10.1002/hsr2.70431" target="_blank">Evaluation of
-                            the Effects of Post Sleeve
-                            Gastrectomy Exercise on Long-term Glucose Profile and Weight Loss among Iranian Females: a
-                            Prospective Cohort Study from 2016 to 2020
-                        </a><br> <i>Health Science Reports ·
-                            2025</i><br>
-                        <p class="role">Co-first author</p>
-                    </li>
+                    <li><a href="https://doi.org/10.3389/fendo.2023.1123999" target="_blank">Protective effects of melatonin against physical injuries to testicular tissue: A systematic review and meta-analysis of animal models</a><br><i>Frontiers in Endocrinology · 2023</i><br><p class="role">Co-first author</p></li>
                 </div>
                 <div class="card--project">
-                    <li> <a href="https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-24161-6"
-                            target="_blank">Adherence to national and international vaccine information sources and
-                            future pandemic preparedness among Iranian adults in the post-COVID-19 era
-                        </a><br> <i>BMC Public Health · 2025</i><br> </li>
+                    <li><a href="https://doi.org/10.3389/fendo.2023.1119553" target="_blank">Protective effects of melatonin against the toxic effects of environmental pollutants and heavy metals on testicular tissue: A systematic review and meta-analysis of animal studies</a><br><i>Frontiers in Endocrinology · 2023</i><br><p class="role">Co-first author</p></li>
                 </div>
-
                 <div class="card--project">
-                    <li> <a href="https://www.doi.org/" target="_blank">Bladder Cancer in the United States: National
-                            Trends and State-Level Patterns from Global Burden of Disease (GBD) Study, 1980-2021
-                        </a><br> <i>
-                            2026</i><br>
-                        <p class="under-review">Under Review</p>
-                        <p class="role">First & corresponding author</p>
-                    </li>
+                    <li><a href="https://doi.org/10.1177/10815589221150645" target="_blank">Correspondence on "Prognostic significance of complement factors in severely ill patients with COVID-19"</a><br><i>Journal of Investigative Medicine · 2023</i><br><p class="role">First author</p></li>
                 </div>
-
-
+                <div class="card--project">
+                    <li><a href="https://doi.org/10.4330/wjc.v14.i12.617" target="_blank">Conduction system disorders and electrocardiographic findings in COVID-19 deceased patients in 2021, Shiraz, Iran</a><br><i>World Journal of Cardiology · 2023</i><br><p class="role">Lead author (thesis)</p></li>
+                </div>
+                <div class="card--project">
+                    <li><a href="https://doi.org/10.5812/archcid-122525" target="_blank">The Efficacy of Ivermectin and Metronidazole vs. Standard Treatment Protocols on Outcomes of COVID-19 in Hospitalized Patients: A Triple-Blinded Randomized Controlled Trial</a><br>Archives of <i>Clinical Infectious Diseases · 2022</i></li>
+                </div>
+                <div class="card--project">
+                    <li><a href="https://doi.org/10.1016/j.yebeh.2022.108888" target="_blank">Driving restrictions in patients with seizures; a review of the regulations from the English-speaking nations</a><br><i>Epilepsy & Behavior · 2022</i></li>
+                </div>
+                <div class="card--project">
+                    <li><a href="https://doi.org/10.3389/fendo.2023.1184745" target="_blank">Protective effects of exogenous melatonin therapy against oxidative stress to male reproductive tissue caused by anti-cancer chemical and radiation therapy: a systematic review and meta-analysis of animal studies</a><br><i>Frontiers in Endocrinology · 2023</i><br><p class="role">Senior author</p></li>
+                </div>
+                <div class="card--project">
+                    <li><a href="https://doi.org/10.5812/semj-128688" target="_blank">ECG Prediction of Mortality in COVID-19 Patients by Sokolow-Lyon Voltage</a><br><i>Shiraz E-Medical Journal · 2022</i><br><p class="role">Lead author (thesis)</p></li>
+                </div>
+                <div class="card--project">
+                    <li><a href="https://doi.org/10.1002/hsr2.1901" target="_blank">Global incidence of intrahepatic cholestasis of pregnancy: A protocol for systematic review and meta‐analysis</a><br><i>Health Science Reports · 2024</i><br><p class="role">First & corresponding author</p></li>
+                </div>
+                <div class="card--project">
+                    <li><a href="https://doi.org/10.1002/pbc.30916" target="_blank">Electrocardiographic abnormalities in patients with sickle cell disease: A systematic review and meta-analysis</a><br><i>Pediatric Blood & Cancer · 2024</i><br><p class="role">Corresponding author</p></li>
+                </div>
+                <div class="card--project">
+                    <li><a href="https://doi.org/10.1002/edm2.472" target="_blank">Machine-learning algorithms in screening for type 2 diabetes mellitus: Data from Fasa Adults Cohort Study</a><br><i>Endocrinology, Diabetes & Metabolism · 2024</i></li>
+                </div>
+                <div class="card--project">
+                    <li><a href="https://link.springer.com/article/10.1007/s15010-024-02244-7" target="_blank">Estimates of global and regional prevalence of Helicobacter pylori infection among individuals with obesity: a systematic review and meta-analysis</a><br><i>Infection · 2024</i><br><p class="role">First & corresponding author</p></li>
+                </div>
+                <div class="card--project">
+                    <li><a href="https://onlinelibrary.wiley.com/doi/10.1002/hsr2.2212" target="_blank">Electrocardiographic findings in patients with sickle cell disease: A protocol for systematic review and meta-analysis</a><br><i>Health Science Reports · 2024</i><br><p class="role">First author</p></li>
+                </div>
+                <div class="card--project">
+                    <li><a href="https://stemcellres.biomedcentral.com/articles/10.1186/s13287-024-03829-7" target="_blank">Comparative effectiveness of mesenchymal stem cell versus bone-marrow mononuclear cell transplantation in heart failure: a meta-analysis of randomized controlled trials</a><br><i>Stem Cell Research & Therapy · 2024</i></li>
+                </div>
+                <div class="card--project">
+                    <li><a href="https://journals.lww.com/annals-of-medicine-and-surgery/abstract/9900/radioprotective_effects_of_melatonin_therapy.2303.aspx" target="_blank">Radioprotective Effects of Melatonin Therapy Against Testicular Oxidative Stress: A Systematic Review and Meta-Analysis of Rodent Models</a><br><i>Annals of Medicine and Surgery · 2024</i><br><p class="role">Corresponding author</p></li>
+                </div>
+                <div class="card--project">
+                    <li><a href="https://doi.org/10.1186/s12916-025-03935-0" target="_blank">Global and Regional Incidence of Intrahepatic Cholestasis of Pregnancy: A Systematic Review and Meta-Analysis</a><br><i>BMC Medicine · 2025</i><br><p class="role">Co-first & corresponding author</p></li>
+                </div>
+                <div class="card--project">
+                    <li><a href="https://www.doi.org/" target="_blank">Performance Comparison of Machine Learning Algorithms for Screening and Predicting 5-year Incidence of Type 2 Diabetes Mellitus: Analyses on Kavar Adults Cohort Study from Iran</a><br><i>Health Science Reports · 2026</i><br><p class="under-review">Under Review</p><p class="role">First author</p></li>
+                </div>
+                <div class="card--project">
+                    <li><a href="https://onlinelibrary.wiley.com/doi/10.1002/hsr2.70431" target="_blank">Evaluation of the Effects of Post Sleeve Gastrectomy Exercise on Long-term Glucose Profile and Weight Loss among Iranian Females: a Prospective Cohort Study from 2016 to 2020</a><br><i>Health Science Reports · 2025</i><br><p class="role">Co-first author</p></li>
+                </div>
+                <div class="card--project">
+                    <li><a href="https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-24161-6" target="_blank">Adherence to national and international vaccine information sources and future pandemic preparedness among Iranian adults in the post-COVID-19 era</a><br><i>BMC Public Health · 2025</i></li>
+                </div>
+                <div class="card--project">
+                    <li><a href="https://www.doi.org/" target="_blank">Bladder Cancer in the United States: National Trends and State-Level Patterns from Global Burden of Disease (GBD) Study, 1980-2021</a><br><i>2026</i><br><p class="under-review">Under Review</p><p class="role">First & corresponding author</p></li>
+                </div>
             </ol>
-
         </section>
-
-
     </div>
 
 </body>
-
 </html>
