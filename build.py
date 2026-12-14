@@ -89,7 +89,7 @@ $verification_meta
 <p class="location">$location</p>
 <hr>
 <div class="intro">
-<small>PROFILE / 001</small>
+<small>PROFILE</small>
 <div>
 <p>General physician, researcher, computer programmer, and clinical data scientist at Shiraz University of Medical Sciences, Shiraz, Iran.</p>
 <p>$contact</p>
