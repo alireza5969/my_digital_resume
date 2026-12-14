@@ -128,11 +128,12 @@ nav a {
 }
 
 h1 {
-  font-size: clamp(38px, 6.6vw, 78px);
+  font-size: clamp(24px, 6.6vw, 78px);
   letter-spacing: -0.09em;
   line-height: 1.06;
   font-weight: 500;
   margin: 0;
+  white-space: nowrap;
 }
 
 .location {
