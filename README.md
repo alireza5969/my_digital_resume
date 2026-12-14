@@ -1,6 +1,6 @@
 # Alireza Sadeghi — digital resume
 
-Edit **content/resume.md** to update the resume. YAML front matter contains contact details, portrait/PDF paths, SEO metadata, and external profile links; everything after the closing --- is Markdown. No HTML editing is needed for routine updates.
+Edit **content/resume.md** to update the resume. YAML front matter contains contact details, portrait/PDF paths, SEO metadata, and external profile links; everything after the closing `---` is Markdown. No HTML editing is needed for routine updates.
 
 ## Local preview
 
@@ -16,19 +16,24 @@ python -m http.server 8000 --directory _site
 
 Open http://localhost:8000.
 
-## Deployment
+## Deployment — Cloudflare Pages
 
-The workflow in .github/workflows/deploy.yml builds _site/ and deploys it to GitHub Pages on pushes to main; it also runs on redesign/** branches for testing.
+The repository is connected to Cloudflare Pages (the existing `my-digital-resume` project), so keep that deployment path rather than switching the domain to GitHub Pages.
 
-For the first deployment, set Settings → Pages → Build and deployment → Source to GitHub Actions. Confirm the custom domain is sadeghimd.ir. The build emits a CNAME file.
+In **Cloudflare Dashboard → Workers & Pages → my-digital-resume → Settings → Builds & deployments**, set:
 
-The repository metadata currently identifies the GitHub Pages homepage as alireza5969.github.io/my_digital_resume/. If sadeghimd.ir currently routes through Cloudflare Pages, verify the existing DNS and hosting arrangement before switching production DNS or removing the Cloudflare project.
+- **Build command:** `python -m pip install -r requirements.txt && python build.py`
+- **Build output directory:** `_site`
+- **Production branch:** `main`
+
+The GitHub Actions workflow validates the build on pushes and pull requests and stores the generated `_site/` as an artifact; Cloudflare Pages handles actual publishing from the production branch. Keep the existing custom domain and DNS configuration unchanged.
 
 ## Files
-- content/resume.md — source-of-truth content
-- build.py — static-site build script
-- assets/css/site.css — responsive styling
-- assets/ — existing portrait and downloadable PDF
-- .github/workflows/deploy.yml — automation
 
-Generated _site/ is a build artifact and should not be committed.
+- `content/resume.md` — source-of-truth content
+- `build.py` — static-site build script
+- `assets/css/site.css` — responsive styling
+- `assets/` — existing portrait and downloadable PDF
+- `.github/workflows/deploy.yml` — build validation
+
+Generated `_site/` is a build artifact and should not be committed.
