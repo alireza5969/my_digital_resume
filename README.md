@@ -1,13 +1,39 @@
-Hey there!
+# Alireza Sadeghi — digital resume
 
-I'm Alireza Sadeghi, a medical doctor working as a family physician at Shiraz University of Medical Sciences.
+Edit **content/resume.md** to update the resume. YAML front matter contains contact details, portrait/PDF paths, SEO metadata, and external profile links; everything after the closing `---` is Markdown. No HTML editing is needed for routine updates.
 
-I have a range of skills and experience in the medical field. I'm skilled in designing clinical studies, conducting systematic reviews and meta-analyses, analyzing data, and programming in R and Python. Additionally, I have a knack for graphical design. 
+## Local preview
 
-If you're interested, you can check out my resume to see examples of my work and publications where I've applied these skills. You can checkout my [ResearchGate](https://www.researchgate.net/profile/Alireza-Sadeghi-14) which I've added my figures, posters, and plots there.
+Requires Python 3.10+.
 
-Currently, I'm on the lookout for a clinical research position. I want to join a high-performance research team in the field of urogenital cancers. My ultimate goal is to become a urologic surgeon and serve my local community in my birth town Darab and have my own research center.
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python build.py
+python -m http.server 8000 --directory _site
+```
 
-If you need any assistance with scientific writing, data analysis, visualization, or coding, don't hesitate to reach out! I'm more than happy to help, even if we need to work remotely.
+Open http://localhost:8000.
 
-Feel free to contact me anytime!
+## Deployment — Cloudflare Pages
+
+The repository is connected to Cloudflare Pages (the existing `my-digital-resume` project), so keep that deployment path rather than switching the domain to GitHub Pages.
+
+In **Cloudflare Dashboard → Workers & Pages → my-digital-resume → Settings → Builds & deployments**, set:
+
+- **Build command:** `python -m pip install -r requirements.txt && python build.py`
+- **Build output directory:** `_site`
+- **Production branch:** `main`
+
+The GitHub Actions workflow validates the build on pushes and pull requests and stores the generated `_site/` as an artifact; Cloudflare Pages handles actual publishing from the production branch. Keep the existing custom domain and DNS configuration unchanged.
+
+## Files
+
+- `content/resume.md` — source-of-truth content
+- `build.py` — static-site build script
+- `assets/css/site.css` — responsive styling
+- `assets/` — existing portrait and downloadable PDF
+- `.github/workflows/deploy.yml` — build validation
+
+Generated `_site/` is a build artifact and should not be committed.
