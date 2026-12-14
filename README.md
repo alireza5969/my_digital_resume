@@ -1,13 +1,34 @@
-Hey there!
+# Alireza Sadeghi — digital resume
 
-I'm Alireza Sadeghi, a medical doctor working as a family physician at Shiraz University of Medical Sciences.
+Edit **content/resume.md** to update the resume. YAML front matter contains contact details, portrait/PDF paths, SEO metadata, and external profile links; everything after the closing --- is Markdown. No HTML editing is needed for routine updates.
 
-I have a range of skills and experience in the medical field. I'm skilled in designing clinical studies, conducting systematic reviews and meta-analyses, analyzing data, and programming in R and Python. Additionally, I have a knack for graphical design. 
+## Local preview
 
-If you're interested, you can check out my resume to see examples of my work and publications where I've applied these skills. You can checkout my [ResearchGate](https://www.researchgate.net/profile/Alireza-Sadeghi-14) which I've added my figures, posters, and plots there.
+Requires Python 3.10+.
 
-Currently, I'm on the lookout for a clinical research position. I want to join a high-performance research team in the field of urogenital cancers. My ultimate goal is to become a urologic surgeon and serve my local community in my birth town Darab and have my own research center.
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python build.py
+python -m http.server 8000 --directory _site
+```
 
-If you need any assistance with scientific writing, data analysis, visualization, or coding, don't hesitate to reach out! I'm more than happy to help, even if we need to work remotely.
+Open http://localhost:8000.
 
-Feel free to contact me anytime!
+## Deployment
+
+The workflow in .github/workflows/deploy.yml builds _site/ and deploys it to GitHub Pages on pushes to main; it also runs on redesign/** branches for testing.
+
+For the first deployment, set Settings → Pages → Build and deployment → Source to GitHub Actions. Confirm the custom domain is sadeghimd.ir. The build emits a CNAME file.
+
+The repository metadata currently identifies the GitHub Pages homepage as alireza5969.github.io/my_digital_resume/. If sadeghimd.ir currently routes through Cloudflare Pages, verify the existing DNS and hosting arrangement before switching production DNS or removing the Cloudflare project.
+
+## Files
+- content/resume.md — source-of-truth content
+- build.py — static-site build script
+- assets/css/site.css — responsive styling
+- assets/ — existing portrait and downloadable PDF
+- .github/workflows/deploy.yml — automation
+
+Generated _site/ is a build artifact and should not be committed.
