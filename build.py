@@ -21,7 +21,9 @@ def main():
     try:
         _, front_matter, body = raw.split("---", 2)
     except ValueError as exc:
-        raise SystemExit("resume.md must start with YAML front matter delimited by ---") from exc
+        raise SystemExit(
+            "resume.md must start with YAML front matter delimited by ---"
+        ) from exc
 
     data = yaml.safe_load(front_matter) or {}
     for key in ("name", "email", "profile_image", "pdf", "links"):
@@ -36,7 +38,7 @@ def main():
 
     social_links = "".join(
         f'<a href="{escape(item["url"])}" target="_blank" rel="noopener noreferrer">'
-        f'{escape(item["label"])} ↗</a>'
+        f"{escape(item['label'])} ↗</a>"
         for item in data["links"]
     )
 
@@ -128,7 +130,7 @@ $verification_meta
 </main>
 <footer>
 <span>ALIREZA SADEGHI, MD</span>
-<span>PHYSICIAN · RESEARCHER · BUILT WITH MARKDOWN</span>
+<span>PHYSICIAN · RESEARCHER · DATA SCIENTIST</span>
 <a href="#top">BACK TO TOP ↑</a>
 </footer>
 </div>

@@ -67,7 +67,7 @@ li {
 #wrapper--hero {
     display: flex;
     align-items: center;
-    gap: 4em;
+    gap: 5em;
 }
 
 #bio,

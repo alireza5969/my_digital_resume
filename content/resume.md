@@ -4,7 +4,7 @@ eyebrow: "Physician · Clinical researcher · Clinical data scientist"
 location: "Shiraz, Iran"
 email: "alireza@sadeghimd.ir"
 secondary_email: "alireza.sadeghi.md@gmail.com"
-profile_image: "assets/profile_pic2.png"
+profile_image: "assets/profile_pic1.png"
 pdf: "assets/Resume - Alireza SADEGHI.pdf"
 description: "Alireza Sadeghi, MD — physician, clinical researcher, and clinical data scientist."
 google_site_verification: "b7Kuo6_S15_r6cs_IiF5j9I8XMT-Oa1nm19Ab81FwHg"
@@ -19,7 +19,9 @@ links:
 My interests include reproducible research, clinical data science, epidemiology, clinical research design, machine learning, Bitcoin, and programming. I enjoy working with computers, Linux, Raspberry Pi devices, and homelab infrastructure. I also self-host an end-to-end encrypted messaging service over the clearnet and Yggdrasil network for friends and family. I use Arch Linux.
 
 ## Skills & Qualifications
+
 ### Analysis
+
 Correlations · regression · diagnostic test accuracy · survival analysis · data science · meta-analysis
 
 ### Software & Programming
@@ -29,9 +31,11 @@ R · Python · Shiny apps · Stata · Quarto · HTML · CSS · SPSS · Prezi · 
 Clinical trials · cohort studies · case-control studies · case-cohort studies · nested case-control studies · diagnostic test accuracy · research leadership · large-scale registries
 
 ### Languages
+
 Persian (native) · English (full professional proficiency; TOEFL 113/120, CELPIP-G 11/12) · Esperanto (exploring) · French (learning; currently A1)
 
 ## Work History
+
 **Academic Editor** — PLOS ONE · 2024–2025
 
 **General Practitioner** — Shiraz University of Medical Sciences · 2022–2025
@@ -41,11 +45,13 @@ Persian (native) · English (full professional proficiency; TOEFL 113/120, CELPI
 **Medical Intern** — Shiraz University of Medical Sciences · 2020–2022
 
 ## Education
+
 **Doctor of Medicine (MD)** — Shiraz University of Medical Sciences · 2015–2022
 
 **Master of Public Health (Health Policy)** — Shiraz University of Medical Sciences · 2023–2025
 
 ## Peer-Reviews
+
 More than 50 peer-reviews for:
 - The Journal of Urology
 - BMC Cancer
@@ -62,9 +68,11 @@ More than 50 peer-reviews for:
 - American Society for Reproductive Medicine (ASRM) — 2026 Congress
 
 ## Passions
+
 Programming · visualization and graphical design · data science · epidemiology · reproducible research · health research methodology · computers and technology · GNU/Linux · family and friends · Bitcoin · Esperanto
 
 ## Publications
+
 1. [Endovascular therapy for acute stroke with a large infarct core: A systematic review and meta-analysis](https://doi.org/10.1016/j.jstrokecerebrovasdis.2023.107427) — *Journal of Stroke and Cerebrovascular Diseases*, 2023.
 2. [Massive pulmonary embolism post sleeve gastrectomy treated with systemic thrombolytic: A case report](https://doi.org/10.1002/ccr3.8211) — *Clinical Case Reports*, 2023. **Corresponding author.**
 3. [Correspondence on “Salivary biomarkers in breast cancer diagnosis: A systematic review and diagnostic meta-analysis”](https://doi.org/10.1002/cam4.6353) — *Cancer Medicine*, 2023. **Corresponding author.**
