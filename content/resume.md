@@ -32,7 +32,7 @@ Clinical trials · cohort studies · case-control studies · case-cohort studies
 
 ### Languages
 
-Persian (native) · English (full professional proficiency; TOEFL 113/120, CELPIP-G 11/12) · Esperanto (exploring) · French (learning; currently A1)
+Persian (native) · English (full professional proficiency; TOEFL 113/120, CELPIP-G 11/12) · Esperanto (exploring) · French (learning; currently A1) · German (learning; currently A1) 
 
 ## Work History
 
@@ -53,6 +53,7 @@ Persian (native) · English (full professional proficiency; TOEFL 113/120, CELPI
 ## Peer-Reviews
 
 More than 50 peer-reviews for:
+
 - The Journal of Urology
 - BMC Cancer
 - F&S Science
@@ -102,4 +103,5 @@ Programming · visualization and graphical design · data science · epidemiolog
 27. Performance Comparison of Machine Learning Algorithms for Screening and Predicting 5-year Incidence of Type 2 Diabetes Mellitus: Analyses on Kavar Adults Cohort Study from Iran — *Health Science Reports*, 2026. **Under review; first author.**
 28. [Evaluation of the Effects of Post Sleeve Gastrectomy Exercise on Long-term Glucose Profile and Weight Loss among Iranian Females: a Prospective Cohort Study from 2016 to 2020](https://onlinelibrary.wiley.com/doi/10.1002/hsr2.70431) — *Health Science Reports*, 2025. **Co-first author.**
 29. [Adherence to national and international vaccine information sources and future pandemic preparedness among Iranian adults in the post-COVID-19 era](https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-24161-6) — *BMC Public Health*, 2025.
-30. Bladder Cancer in the United States: National Trends and State-Level Patterns from Global Burden of Disease (GBD) Study, 1980–2021 — 2026. **Under review; first & corresponding author.**
+30. Bladder Cancer in the United States: National Trends and State-Level Patterns from Global Burden of Disease (GBD) Study, 1980–2021 — 2026. **Under review**; **first & corresponding author.**
+31. [Decision Models in Systematic Reviews (DMSR): protocol for a diagnostic accuracy study of fast AI decision models as a rule-out filter in title and abstract screening](https://temp.protocol.dmsr.ir/v/latest). **Preprint**; **first & corresponding author.**

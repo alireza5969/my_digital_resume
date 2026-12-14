@@ -130,7 +130,7 @@ $verification_meta
 </main>
 <footer>
 <span>ALIREZA SADEGHI, MD</span>
-<span>PHYSICIAN · RESEARCHER · DATA SCIENTIST</span>
+<span>PHYSICIAN · RESEARCHER · CLINICAL DATA SCIENTIST</span>
 <a href="#top">BACK TO TOP ↑</a>
 </footer>
 </div>
