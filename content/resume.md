@@ -16,8 +16,6 @@ links:
   - {label: "ResearchGate", url: "https://www.researchgate.net/profile/Alireza-Sadeghi-14"}
 ---
 
-General physician, researcher, computer programmer, and clinical data scientist at Shiraz University of Medical Sciences, Shiraz, Iran.
-
 My interests include reproducible research, clinical data science, epidemiology, clinical research design, machine learning, Bitcoin, and programming. I enjoy working with computers, Linux, Raspberry Pi devices, and homelab infrastructure. I also self-host an end-to-end encrypted messaging service over the clearnet and Yggdrasil network for friends and family. I use Arch Linux.
 
 ## Skills & Qualifications
